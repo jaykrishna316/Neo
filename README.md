@@ -1,3 +1,10 @@
+<p align="center">
+  <img src="assets/primeape94-mark.svg" width="110" alt="Primeape94 Lab mark">
+  <br>
+  <sub>Built by <a href="https://www.linkedin.com/in/jayakrishnaichapurapu/">Jayakrishna Ichapurapu</a> · <b>Primeape94 Lab</b> · MIT License</sub>
+</p>
+
+
 # Neo 4.0: Semantic Multi-Developer Coordination Engine
 
 > **Eliminates Git merge conflicts by coordinating developers at the semantic layer — preventing conflicts BEFORE they reach Git**
@@ -587,3 +594,9 @@ MIT — See [LICENSE](LICENSE)
 ---
 
 *Note: Full technical details (Phase 3 deep dive, empirical methodology, advanced configuration) moved to `docs/` and `baseline_comparison/` folders for clarity.*
+
+---
+
+<p align="center">
+  <a href="https://github.com/jaykrishna316/TrapR"><img src="assets/trapr-banner.svg" alt="Code fingerprinted: TrapR traceable markers and behavioral canaries" width="100%"></a>
+</p>
